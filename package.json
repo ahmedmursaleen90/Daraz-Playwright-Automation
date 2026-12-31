@@ -1,0 +1,17 @@
+{
+  "name": "daraz-playwright-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "End-to-end UI automation for Daraz.pk using Playwright and Page Object Model",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report",
+    "codegen": "playwright codegen https://www.daraz.pk/"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0"
+  }
+}
